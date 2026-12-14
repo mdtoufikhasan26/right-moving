@@ -100,7 +100,7 @@ export default function HomePage() {
         <div className="absolute -top-24 -right-24 w-96 h-96 bg-brand-orange/15 rounded-full blur-3xl" />
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div className="relative max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -158,7 +158,7 @@ export default function HomePage() {
 
       {/* Moving Made Simple & Services */}
       <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             variants={fadeUp}
             initial="hidden"
@@ -208,7 +208,7 @@ export default function HomePage() {
 
       {/* Why Choose Right Moving & Our Vans */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Why Choose Right Moving?</span>
@@ -262,7 +262,7 @@ export default function HomePage() {
 
       {/* Managed Storage Locations */}
       <section id="storage" className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} className="max-w-3xl mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Storage Services</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-2">Managed Storage Across UK &amp; Europe</h2>
@@ -284,7 +284,7 @@ export default function HomePage() {
 
       {/* Pricing of Removals */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Transparent Pricing</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-2">Pricing of Removals</h2>
@@ -308,7 +308,7 @@ export default function HomePage() {
 
       {/* Ready to Move CTA */}
       <section className="py-16 bg-brand-orange text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h2 className="text-3xl font-extrabold">Ready to Move?</h2>
             <p className="text-white/90 mt-1">Tell us about your move and we'll take care of the rest.</p>

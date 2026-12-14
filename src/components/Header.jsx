@@ -17,7 +17,7 @@ export default function Header() {
     <>
       {/* Top Utility Bar */}
       <div className="bg-brand-navy text-gray-300 text-xs py-2 border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2">
           <div className="flex items-center gap-4">
             <a href="tel:+441202070180" className="hover:text-brand-orange transition flex items-center gap-1.5 whitespace-nowrap">
               <Phone className="w-3.5 h-3.5 text-brand-orange shrink-0" />
@@ -56,7 +56,7 @@ export default function Header() {
 
       {/* Main Sticky Header */}
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             <Logo />
 

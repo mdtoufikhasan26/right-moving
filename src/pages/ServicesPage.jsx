@@ -56,7 +56,7 @@ export default function ServicesPage() {
           alt="Moving & Relocation Services"
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Our Services</span>
             <h1 className="text-4xl sm:text-5xl font-extrabold mt-2">Moving &amp; Relocation Services</h1>
@@ -68,7 +68,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Alternating Service Showcase */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <section className="py-20 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {servicesList.map((s, i) => {
           const Icon = s.icon;
           const isReversed = i % 2 === 1;
@@ -126,7 +126,7 @@ export default function ServicesPage() {
 
       {/* 8 Storage Locations */}
       <section className="py-16 bg-gray-50 border-t border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Storage Network</span>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">Our 8 Storage Locations</h3>

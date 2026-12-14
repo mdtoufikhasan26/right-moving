@@ -38,7 +38,7 @@ export default function AboutUsPage() {
     <div className="bg-white min-h-screen">
       {/* Hero */}
       <section className="bg-brand-navy text-white py-16 lg:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">About Right Moving</span>
             <h1 className="text-4xl sm:text-5xl font-extrabold mt-2">Moving Made Simple Across the UK &amp; Europe</h1>
@@ -51,7 +51,7 @@ export default function AboutUsPage() {
 
       {/* Stats */}
       <section className="py-12 bg-gray-50 border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map((s) => (
             <div key={s.label} className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm text-center">
               <div className="text-3xl sm:text-4xl font-extrabold text-brand-orange">{s.value}</div>
@@ -62,7 +62,7 @@ export default function AboutUsPage() {
       </section>
 
       {/* Story & Legal */}
-      <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-16 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Who We Are</span>
@@ -110,7 +110,7 @@ export default function AboutUsPage() {
 
       {/* Core Values */}
       <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h2 className="text-3xl font-extrabold text-brand-navy">Our Commitment to Every Move</h2>
           </div>

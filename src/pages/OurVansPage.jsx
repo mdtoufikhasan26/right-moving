@@ -34,7 +34,7 @@ export default function OurVansPage() {
   return (
     <div className="bg-gray-50 min-h-screen">
       <section className="bg-brand-navy text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
             <span className="text-xs font-bold uppercase tracking-widest text-brand-orange">Our Fleet</span>
             <h1 className="text-4xl sm:text-5xl font-extrabold mt-2">Our Vans</h1>
@@ -45,7 +45,7 @@ export default function OurVansPage() {
         </div>
       </section>
 
-      <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-6">
+      <section className="py-16 max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-6">
         {vans.map((van, idx) => (
           <motion.div
             key={van.name}
